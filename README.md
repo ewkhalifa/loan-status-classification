@@ -1,6 +1,8 @@
 # Loan status classification · COE 292
 
-Our team compared three models for predicting four loan status labels (H, M, L and R) from 614 applications. The linear support vector machine achieved the highest test accuracy at **76%**.
+Which model best separates four loan status categories? Our team compared K-nearest neighbors, a linear support vector machine and a one-dimensional convolutional neural network on 614 applications. The [notebook](analysis.ipynb) covers feature preparation, model training and class-level evaluation.
+
+The **linear SVM** led with **76% test accuracy** and a **73% weighted F1 score**. Its recall varied sharply by class, from 37% for class 3 to 100% for class 2.
 
 ## Reported results
 
