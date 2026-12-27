@@ -20,7 +20,7 @@ The COE 292 final report used an 80/20 split with 123 applications in the test s
 
 Figures are from pages 6–11 of the COE 292 team final report. The SVM cross-validation figure is the mean of the ten fold scores listed in the report.
 
-† The report attributes 64.68% to the CNN. The corresponding [notebook](analysis.ipynb) cell evaluates KNN, so this attribution remains unverified.
+
 
 ## Run locally
 
